@@ -13,6 +13,7 @@ Lauren Tan 参与 Grok Bot 的工程工作，也是 React Compiler 核心团队�
 ## 安装
 
 将本仓库的 `SKILL.md` 放进个人 Codex 技能目录 `~/.codex/skills/tudou-prompt-method/`。如果你设置了 `CODEX_HOME`，使用该目录下的 `skills/tudou-prompt-method/`。然后在 Codex 中调用 `$tudou-prompt-method`。
+或者跟你的ai说：帮我下载https://github.com/pvhgfm5w4z-collab/tudou-prompt-method。
 
 ## 示例
 
